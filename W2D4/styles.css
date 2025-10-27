@@ -1,0 +1,17 @@
+body{
+  background-color: rgb(0, 0, 0);
+}
+
+nav {
+  background-color: rgb(0, 128, 121);
+
+}
+
+.card img {
+  object-fit: cover;
+  height: 250px;
+}
+
+.card-added {
+  border: 2px solid red !important;
+}
